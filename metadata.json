@@ -1,0 +1,7 @@
+{
+  "name": "AI - Personalized Diabetes Nutrition Plan",
+  "description": "An AI-powered application that generates personalized nutrition plans for individuals with diabetes, considering health data and socioeconomic factors to create accessible and effective meal plans, including visual aids for low-literacy users.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
